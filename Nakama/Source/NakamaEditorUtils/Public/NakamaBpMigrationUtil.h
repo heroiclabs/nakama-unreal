@@ -25,7 +25,7 @@ class UNakamaBpMigrationUtil : public UEditorUtilityLibrary
 	GENERATED_BODY()
 
 public:
-	UFUNCTION(BlueprintCallable)
+	UFUNCTION(BlueprintCallable, Category = "Nakama|Migration")
 	static int32 ReplaceLatentNakamaNodesWithComments(UBlueprint* Blueprint);
 
 private:
