@@ -19,6 +19,8 @@
 #include "EditorUtilityLibrary.h"
 #include "NakamaBpMigrationUtil.generated.h"
 
+class UEdGraphNode;
+
 UCLASS()
 class UNakamaBpMigrationUtil : public UEditorUtilityLibrary
 {
